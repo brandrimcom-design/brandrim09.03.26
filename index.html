@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brandrim Luxury Digital Agency</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- الشريط العلوي -->
+<div class="top-bar">
+  <a href="#privacy">سياسة الخصوصية</a>
+  <a href="#about">من نحن</a>
+  <a href="#contact">اتصل بنا</a>
+  <a href="#services">الخدمات</a>
+</div>
+
+<!-- شريط التنقل -->
+<header class="navbar">
+  <div class="logo">Brandrim</div>
+  <nav class="nav-links">
+    <a href="#services">الخدمات</a>
+    <a href="#why">لماذا نحن</a>
+    <a href="#portfolio">أعمالنا</a>
+    <a href="#testimonials">الآراء</a>
+    <a href="#contact-footer">تواصل معنا</a>
+  </nav>
+  <div class="cart-icon" id="cartIcon">
+    <span class="cart-count" id="cartCount">0</span>
+    <img src="https://img.icons8.com/ios-filled/50/ffffff/shopping-cart.png" alt="السلة">
+  </div>
+  <div class="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+</header>
+
+<!-- القسم الرئيسي -->
+<section class="hero">
+  <h1>PREMIUM DIGITAL AGENCY</h1>
+  <p>واجهة رقمية تليق بعلامتك الفاخرة</p>
+  <p>نصمم تجارب VIP ترفع قيمة علامتك وتحوّل الزائر إلى عميل مستعد للاستثمار</p>
+  <a href="#services" class="btn btn-gold">أطلب الآن</a>
+  <a href="https://wa.me/212698490007" class="btn btn-whatsapp" target="_blank">تواصل عبر واتساب</a>
+</section>
+
+<!-- إشعار السلة -->
+<div id="cart-notification"></div>
+
+<!-- قسم الخدمات -->
+<section class="section services" id="services">
+  <h2 class="section-title">باقات رقمية بمستوى تنفيذي</h2>
+  <div class="cards">
+
+    <div class="service-card">
+      <h3>Followers</h3>
+      <img src="images/Followers.png" class="service-image" alt="Followers">
+      <div class="price-box">
+        <span class="old-price">200 MAD</span>
+        <span class="new-price">100 MAD</span>
+        <span class="discount">-40%</span>
+      </div>
+      <ul style="list-style: none; margin-bottom: 20px;">
+        <li>زيادة المتابعين والمشتركين</li>
+        <li>دعم مستمر وتواصل دائم</li>
+      </ul>
+      <div class="countdown" data-target="2026-03-31T23:59:59"></div>
+      <button class="btn btn-cart add-to-cart" data-package="Followers" data-price="100 MAD">🛒 أضف إلى السلة</button>
+    </div>
+
+    <div class="service-card">
+      <h3>Qrcode</h3>
+      <img src="images/Qrcode.png" class="service-image" alt="QR Code">
+      <div class="price-box">
+        <span class="old-price">50 MAD</span>
+        <span class="new-price">30 MAD</span>
+        <span class="discount">-35%</span>
+      </div>
+      <ul style="list-style: none; margin-bottom: 20px;">
+        <li>إنشاء هوية بصرية مميزة</li>
+        <li>تميّزك عن المنافسين</li>
+      </ul>
+      <div class="countdown" data-target="2026-03-31T23:59:59"></div>
+      <button class="btn btn-cart add-to-cart" data-package="Qrcode" data-price="30 MAD">🛒 أضف إلى السلة</button>
+    </div>
+
+    <div class="service-card">
+      <h3>Logo</h3>
+      <img src="images/Logo1.png" class="service-image" alt="Logo">
+      <div class="price-box">
+        <span class="old-price">200 MAD</span>
+        <span class="new-price">150 MAD</span>
+        <span class="discount">-25%</span>
+      </div>
+      <ul style="list-style: none; margin-bottom: 20px;">
+        <li>تصميم شعار استراتيجي عالي الجودة</li>
+        <li>تصميم شعار خاص بك</li>
+      </ul>
+      <div class="countdown" data-target="2026-03-31T23:59:59"></div>
+      <button class="btn btn-cart add-to-cart" data-package="Logo" data-price="150 MAD">🛒 أضف إلى السلة</button>
+    </div>
+
+    <div class="service-card">
+      <h3>IPTV</h3>
+      <img src="images/Iptv2.png" class="service-image" alt="IPTV">
+      <div class="price-box">
+        <span class="old-price">300 MAD</span>
+        <span class="new-price">200 MAD</span>
+        <span class="discount">-25%</span>
+      </div>
+      <ul style="list-style: none; margin-bottom: 20px;">
+        <li>مشاهدة جميع المباريات والبرامج</li>
+        <li>أكثر من 20000 قناة</li>
+        <li>دعم مستمر طوال الاشتراك</li>
+      </ul>
+      <div class="countdown" data-target="2026-03-31T23:59:59"></div>
+      <button class="btn btn-cart add-to-cart" data-package="IPTV" data-price="200 MAD">🛒 أضف إلى السلة</button>
+    </div>
+
+    <div class="service-card">
+      <h3>COURS DIGITAL</h3>
+      <img src="images/Cours.png" class="service-image" alt="Cours Digital">
+      <div class="price-box">
+        <span class="old-price">200 MAD</span>
+        <span class="new-price">99 MAD</span>
+        <span class="discount">-50%</span>
+      </div>
+      <ul style="list-style: none; margin-bottom: 20px;">
+        <li>مجلد شامل لأكثر من 100 دورة رقمية</li>
+        <li>مع استشارة في مجال الربح من الويب</li>
+      </ul>
+      <div class="countdown" data-target="2026-03-31T23:59:59"></div>
+      <button class="btn btn-cart add-to-cart" data-package="COURS DIGITAL" data-price="99 MAD">🛒 أضف إلى السلة</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- قسم سياسة الخصوصية -->
+<section class="section" id="privacy">
+  <h2 class="section-title">سياسة الخصوصية</h2>
+  <div class="info-section">
+    <p>في Brandrim، نحن ملتزمون بحماية خصوصيتك. توضح هذه السياسة كيفية جمعنا واستخدامنا وحماية معلوماتك الشخصية.</p>
+    <h3>المعلومات التي نجمعها</h3>
+    <p>قد نقوم بجمع المعلومات التالية:</p>
+    <ul>
+      <li>الاسم وعنوان البريد الإلكتروني ورقم الهاتف.</li>
+      <li>تفاصيل الاستعلامات والطلبات.</li>
+      <li>معلومات حول زياراتك للموقع.</li>
+    </ul>
+    <h3>كيف نستخدم معلوماتك</h3>
+    <p>نستخدم معلوماتك لتقديم الخدمات، وتحسين تجربتك، والتواصل معك بخصوص عروضنا.</p>
+    <h3>حماية المعلومات</h3>
+    <p>نتخذ إجراءات أمنية لحماية بياناتك من الوصول غير المصرح به.</p>
+    <p>لأي استفسار، يرجى التواصل معنا عبر البريد الإلكتروني: brandrim.com@gmail.com</p>
+  </div>
+</section>
+
+<!-- قسم من نحن -->
+<section class="section" id="about">
+  <h2 class="section-title">من نحن</h2>
+  <div class="info-section">
+    <p>Brandrim هي وكالة رقمية فاخرة تأسست لتقديم حلول مبتكرة للعلامات التجارية الطموحة. نحن نؤمن بأن التصميم الرقمي الراقي يمكن أن يحول الزوار إلى عملاء مخلصين.</p>
+    <h3>رؤيتنا</h3>
+    <p>أن نكون الرواد في تقديم خدمات رقمية تجمع بين الفخامة والوظائف المتطورة.</p>
+    <h3>قيمنا</h3>
+    <ul>
+      <li>الإبداع والابتكار.</li>
+      <li>الجودة والاهتمام بالتفاصيل.</li>
+      <li>الشفافية والثقة.</li>
+    </ul>
+    <p>فريقنا من الخبراء يعمل بشغف لتحقيق رؤية عملائنا وتجاوز توقعاتهم.</p>
+  </div>
+</section>
+
+<!-- قسم اتصل بنا -->
+<section class="section" id="contact">
+  <h2 class="section-title">اتصل بنا</h2>
+  <div class="info-section">
+    <p>نحن هنا للإجابة على استفساراتك ومساعدتك في اختيار الباقة المناسبة.</p>
+    <h3>معلومات الاتصال</h3>
+    <p><strong>البريد الإلكتروني:</strong> <a href="mailto:brandrim.com@gmail.com">brandrim.com@gmail.com</a></p>
+    <p><strong>الهاتف:</strong> <a href="tel:+212698490007">0698490007</a></p>
+    <p><strong>واتساب:</strong> <a href="https://wa.me/212698490007" target="_blank">تواصل عبر واتساب</a></p>
+    <h3>ساعات العمل</h3>
+    <p>نعمل على مدار الساعة طوال أيام الأسبوع للرد على استفساراتكم.</p>
+  </div>
+</section>
+
+<!-- الفوتر -->
+<footer id="contact-footer">
+  <div class="footer-content">
+    <div class="footer-logo">Brandrim</div>
+    <div class="footer-social">
+      <a href="https://www.instagram.com/brandrim.ma?igsh=OWh5OWFqMWpmc2Qx" target="_blank" aria-label="إنستغرام">
+        <img src="https://img.icons8.com/fluency/48/000000/instagram-new.png" alt="إنستغرام">
+      </a>
+      <a href="https://www.facebook.com/share/1CoShkjArs/" target="_blank" aria-label="فيسبوك">
+        <img src="https://img.icons8.com/fluency/48/000000/facebook.png" alt="فيسبوك">
+      </a>
+      <a href="mailto:brandrim.com@gmail.com" aria-label="البريد الإلكتروني">
+        <img src="https://img.icons8.com/fluency/48/000000/gmail.png" alt="بريد">
+      </a>
+    </div>
+    <div class="footer-contact">
+      <p>البريد الإلكتروني: <a href="mailto:brandrim.com@gmail.com">brandrim.com@gmail.com</a></p>
+      <p>الهاتف: <a href="tel:+212698490007">0698490007</a></p>
+    </div>
+    <p class="copyright">© 2026 Brandrim Luxury Agency. جميع الحقوق محفوظة.</p>
+  </div>
+</footer>
+
+<!-- زر واتساب العائم -->
+<a href="https://wa.me/212698490007" class="whatsapp-float" target="_blank" aria-label="تواصل معنا عبر واتساب">
+  <img src="https://img.icons8.com/color/48/000000/whatsapp--v1.png" alt="واتساب">
+  <span>تواصل معنا</span>
+</a>
+
+<!-- لوحة السلة الجانبية -->
+<div class="cart-panel" id="cartPanel">
+  <div class="cart-header">
+    <h3>سلة المشتريات</h3>
+    <button class="close-cart" id="closeCart">&times;</button>
+  </div>
+  <div class="cart-items" id="cartItems">
+    <p class="empty-cart">السلة فارغة</p>
+  </div>
+  <div class="cart-footer">
+    <button class="btn btn-gold" id="checkoutBtn">إتمام الشراء عبر واتساب</button>
+  </div>
+</div>
+<div class="cart-overlay" id="cartOverlay"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
